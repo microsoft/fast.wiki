@@ -3,7 +3,7 @@ FAST-DNA has worked diligently from the ground up to build a component framework
 ## Microsoft accessibility
 Active collaboration occurs with both Microsoft’s legal and marketing teams to deliver inclusive and accessible experiences.
 
-+ To learn more about Microsoft's commitment visit their [accessibility](https://www.microsoft.com/en-us/accessibility) website.
+To learn more about Microsoft's commitment visit their [accessibility](https://www.microsoft.com/en-us/accessibility) website.
 
 ### Internal resources
 For employees of Microsoft there are a few additional resources available.

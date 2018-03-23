@@ -1,0 +1,13 @@
+FAST-DNA has worked diligently from the ground up to build a component framework that meets all WCAG 2.0 AA standards. Every new component or website revision involves a rigorous approval process to validate and document compliance.
+
+## Microsoft accessibility
+Active collaboration occurs with both Microsoft’s legal and marketing teams to deliver inclusive and accessible experiences.
+
++ To learn more about Microsoft's commitment visit their [accessibility](https://www.microsoft.com/en-us/accessibility) website.
+
+### Internal resources
+For employees of Microsoft there are a few additional resources available.
+
++ [Microsoft Accessibility Standards (MAS)](https://microsoft.sharepoint.com/teams/msenable/Pages/AccessibilityStandard.aspx)
++ [When to include accessibility](https://mscomaccessibility.azurewebsites.net/best-practices)
++ [Building accessibility into Microsoft websites](https://mscomaccessibility.azurewebsites.net)

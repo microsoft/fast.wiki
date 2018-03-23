@@ -11,3 +11,8 @@ For employees of Microsoft there are a few additional resources available.
 + [Microsoft Accessibility Standards (MAS)](https://microsoft.sharepoint.com/teams/msenable/Pages/AccessibilityStandard.aspx)
 + [When to include accessibility](https://mscomaccessibility.azurewebsites.net/best-practices)
 + [Building accessibility into Microsoft websites](https://mscomaccessibility.azurewebsites.net)
+
+## Browser Bugs?
+* [Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/)
+* [Chrome](https://www.chromium.org/for-testers/bug-reporting-guidelines)
+* [Narrator](https://microsoft.visualstudio.com/OS/_workitems?_a=new&witd=Bug) including path "OS\Core\DEP\UXP-User Experience Platform\Accessibility\Narrator"

@@ -16,7 +16,7 @@ A React higher-order component (HOC) library for managing component JSS styleshe
 ### FAST React viewer
 A self contained React component which shows content in an iframe. This can be used to as a method for previewing a React component(s) or an entire page. [Readme](https://github.com/Microsoft/fast-dna/tree/master/packages/fast-viewer)
 
-## General packages
+## Shared packages
 ### FAST animations
 An animation library that simplifies interactions and animations using the Web Animation API. Provides a convenient abstraction layer over the Web Animation API while still allowing full access to it. [Readme](https://github.com/Microsoft/fast-dna/tree/master/packages/fast-animation)
 

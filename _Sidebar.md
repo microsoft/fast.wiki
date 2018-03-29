@@ -1,3 +1,6 @@
+Getting started
+* [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
+
 Development Workflow
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)
 * [Create a new branch](https://github.com/Microsoft/fast-dna/wiki/create-a-new-branch)
@@ -6,10 +9,9 @@ Development Workflow
 * [Cleaning repositories](https://github.com/Microsoft/fast-dna/wiki/cleaning-repositories)
 
 Quality
-* [Accessibility](https://github.com/Microsoft/fast-dna/wiki/Accessibility)
-* [Architecture](https://github.com/Microsoft/fast-dna/wiki/Architecture)
-* [Coding standards](https://github.com/Microsoft/fast-dna/wiki/Coding-standards)
-* [Localization](https://github.com/Microsoft/fast-dna/wiki/Localization)
+* [Accessibility](https://github.com/Microsoft/fast-dna/wiki/accessibility)
+* [Architecture](https://github.com/Microsoft/fast-dna/wiki/architecture)
+* [Coding standards](https://github.com/Microsoft/fast-dna/wiki/coding-standards)
+* [Localization](https://github.com/Microsoft/fast-dna/wiki/localization)
 
-Getting Started
-* [Packages](https://github.com/Microsoft/fast-dna/wiki/Packages)
+Testing

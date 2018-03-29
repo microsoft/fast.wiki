@@ -1,5 +1,5 @@
-* [Getting started](https://github.com/Microsoft/fast-dna/wiki)
-* * [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
+[Getting started](https://github.com/Microsoft/fast-dna/wiki)
+* [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 
 Development Workflow
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)

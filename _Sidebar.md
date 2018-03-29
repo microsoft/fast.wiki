@@ -1,4 +1,4 @@
-[Getting started](https://github.com/Microsoft/fast-dna/wiki)
+[Home](https://github.com/Microsoft/fast-dna/wiki)
 * [Installation](https://github.com/Microsoft/fast-dna/wiki/installation)
 * [NPM packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 

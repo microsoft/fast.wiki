@@ -1,14 +1,28 @@
-For improved maintainability and consistency the following practices are commonly used.
+These guidelines are used for maintaining consistency across the entire repository.
 
-* Markup and asset names (images, fonts, styles, scripts) are lower case, hyphen-delimited, and abbreviation-less except for industry known acronyms.
+## Core principles
+* Build for maintainability
+* Build for scalability
+* Build for performance
 
-**For elements**
-* The `id` attribute should be camelCased (e.g. shopNow) and Hungarian notation (e.g. frmShop).
+## Naming Conventions
+* Avoid all abbreviations, except where common industry acronyms
+* Use names that are clear and intuitive
+* Use multiple names with hyphen delimiters
+* Use semantic names instead of presentational
 
-**For images**
-* Lead with an intuitive image name, followed by viewport, and dimensions formatted as name-viewport-width-height.
-* The viewport should follow this naming pattern: (*-vp1-*, *-vp2-*, *-vp3-*, *-vp4-*, *-vp5-*, *-vp6-*)
-* If one image size is used for all viewports, then eliminate the *-vp and instead just include the dimensions.
+### HTML Elements
+* Use lower case HTML attributes, class names and identifiers
+* Use Hungarian notation (e.g. frmShop) for id's
 
-**Image optimization**
-* Use appropriate file types to optimize for size without impacting quality.
+### Spacing
+* Use 4 spaces for tabs
+* Use { open and close } brackets on new lines
+* Use blank lines before and after conditions
+* Use blank lines before the start of a new comment
+
+### Code commenting
+* When commenting inline with todo statements use `//TODO: [issue] : [description]` to ensure there is a work item to reconcile later
+* Be verbose and do explain what you're doing and why you're doing it.
+* Use `//` for single line comment blocks
+* Use ` /* */` for multiple line comment blocks

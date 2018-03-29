@@ -2,7 +2,7 @@
 * [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 
 Contributors guidance
-* [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issues-guidance)
+* [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
 * [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-requests-guidance)
 
 Policies

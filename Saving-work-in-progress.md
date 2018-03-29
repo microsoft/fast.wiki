@@ -1,5 +1,3 @@
-*Note:** Never pull master into your local branch.
-
 1. When saving work that is in progress, it's best practice to actively commit to your feature branch when it feels best to "save" your work. These commits should be squashed or amended before the final Pull Request is submitted.
 ```bash
 $ git commit -m "wip"

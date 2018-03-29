@@ -1,7 +1,7 @@
 FAST-DNA has worked diligently from the ground up to build a component framework that meets all WCAG 2.0 AA standards. Every new component or website revision involves a rigorous approval process to validate and document compliance.
 
 ## Microsoft accessibility
-Active collaboration occurs with both Microsoft’s legal and marketing teams to deliver inclusive and accessible experiences.
+Active collaboration occurs with both Microsoft’s legal, accessibility, and marketing teams to deliver inclusive and accessible experiences. Additionally, Deque has been instrumental in helping us achieve our accessibility goals.
 
 To learn more about Microsoft's commitment visit their [accessibility](https://www.microsoft.com/en-us/accessibility) website.
 

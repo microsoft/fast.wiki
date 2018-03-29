@@ -9,6 +9,7 @@ Community Policies
 Contributors guidance
 * [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
 * [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
+* [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)
 
 Development guidance
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)

@@ -1,17 +1,15 @@
 
 1. Create a unique branch name tracking `origin/master`
 ```bash
-$ git checkout -b <feature-branch-name> origin/master
-```
-For example,
-```bash
-$ git checkout -b users/joe/task-issue-title origin/master
+$ git checkout -b <users/alias/feature-branch-name> origin/master
 ```
 2. Use git status to verify the current branch and modified files.
 ```bash
 $ git status
 ```
-3. Use git add to prepare your work for committing
+
+## Add changed files to index
+Use git add to prepare your work for committing
 ```bash
 $ git add --all 
 ```

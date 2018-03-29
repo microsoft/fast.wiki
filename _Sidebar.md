@@ -1,5 +1,6 @@
 [Getting started](https://github.com/Microsoft/fast-dna/wiki)
 * [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
+* [Installation](https://github.com/Microsoft/fast-dna/wiki/installation)
 
 Community Policies
 * [Licensing](https://github.com/Microsoft/fast-dna/blob/master/LICENSE)

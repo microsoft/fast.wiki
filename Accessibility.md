@@ -20,7 +20,7 @@ The base component packages support IE10+ and all modern browsers.
 * [Chrome](https://www.chromium.org/for-testers/bug-reporting-guidelines)
 * [Narrator](https://microsoft.visualstudio.com/OS/_workitems?_a=new&witd=Bug) including path "OS\Core\DEP\UXP-User Experience Platform\Accessibility\Narrator"
 
-### Animation accessibility considerations
+## Animation accessibility
 
 * End users should have a mechanism to reduce or remove animations from their experience. The Safari devs have proposed a media query for reduced animation. ("prefers-reduced-motion")
 * Some users with vestibular disorders or other cognitive disabilities have problems with movement. A safe fallback for nearly all users is fade animations.

@@ -11,24 +11,24 @@ These guidelines help to improve readability and maintainability for consistency
 * Use multiple names with hyphen delimiters
 * Use semantic names instead of presentational
 
-### Spacing
+## Spacing
 * Use 4 spaces for tabs
 * Use { open and close } brackets on new lines
 * Use blank lines before and after conditions
 * Use blank lines before the start of a new comment
 
-### Code commenting
+## Code commenting
 * When commenting inline with todo statements use `//TODO: [issue] : [description]` to ensure there is a work item to reconcile later
 * Be verbose and do explain what you're doing and why you're doing it.
 * Use `//` for single line comment blocks
 * Use ` /* */` for multiple line comment blocks
 
-### HTML
-#### Elements
+## HTML
+### Elements
 * Use lower case HTML attributes, class names and identifiers
 * Use Hungarian notation (e.g. frmShop) for id's
 
-#### Class names
+### Class names
 Semantic objects use custom named CSS class selectors to improve maintainability and separation of concerns. Always include the proper scoping when building pages.
 
 <table className="c-table o-divided" summary="Table of CSS naming conventions with descriptions and examples for how to use">

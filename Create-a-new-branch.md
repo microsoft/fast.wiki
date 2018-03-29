@@ -8,16 +8,6 @@ $ git checkout -b <users/alias/feature-branch-name> origin/master
 $ git status
 ```
 
-## Add changed files to index
-Use git add to prepare your work for committing
-```bash
-$ git add --all 
-```
-or
-```bash
-$ git add .
-```
-
 ## Recommended best practices
 * Use all lower cased hyphen-delimited branch names for readability
 * Format as <users/alias/branch-name>. For example, users/jdoe/task-issue-title

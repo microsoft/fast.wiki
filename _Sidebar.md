@@ -21,7 +21,6 @@ Development guidance
 
 Quality guidance
 * [Accessibility](https://github.com/Microsoft/fast-dna/wiki/accessibility)
-* [Architecture](https://github.com/Microsoft/fast-dna/wiki/architecture)
 * [Coding standards](https://github.com/Microsoft/fast-dna/wiki/coding-standards)
 * [Localization](https://github.com/Microsoft/fast-dna/wiki/localization)
 

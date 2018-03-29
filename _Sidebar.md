@@ -1,5 +1,12 @@
 [Getting started](https://github.com/Microsoft/fast-dna/wiki)
 * [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
+* [Contributing]()
+
+Policies
+* [Licensing](https://github.com/Microsoft/fast-dna/blob/master/LICENSE)
+* [Contributions](https://github.com/Microsoft/fast-dna/blob/master/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/Microsoft/fast-dna/blob/master/CODE_OF_CONDUCT.md)
+* [Accessibility](https://github.com/Microsoft/fast-dna/wiki/accessibility)
 
 Development
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)
@@ -9,7 +16,6 @@ Development
 * [Cleaning repositories](https://github.com/Microsoft/fast-dna/wiki/cleaning-repositories)
 
 Quality
-* [Accessibility](https://github.com/Microsoft/fast-dna/wiki/accessibility)
 * [Architecture](https://github.com/Microsoft/fast-dna/wiki/architecture)
 * [Coding standards](https://github.com/Microsoft/fast-dna/wiki/coding-standards)
 * [Localization](https://github.com/Microsoft/fast-dna/wiki/localization)

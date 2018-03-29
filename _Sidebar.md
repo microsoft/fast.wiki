@@ -15,4 +15,4 @@ Quality
 * [Localization](https://github.com/Microsoft/fast-dna/wiki/localization)
 
 Testing
-* [On devices]()
+* [On devices](https://github.com/Microsoft/fast-dna/wiki/Testing-on-devices)

@@ -15,5 +15,5 @@ Quality
 * [Localization](https://github.com/Microsoft/fast-dna/wiki/localization)
 
 Testing
-* [On devices](https://github.com/Microsoft/fast-dna/wiki/Testing-on-devices)
-* [Web Checklist](https://github.com/Microsoft/fast-dna/wiki/Web-checklist)
+* [The process](https://github.com/Microsoft/fast-dna/wiki/the-process)
+* [On devices](https://github.com/Microsoft/fast-dna/wiki/testing-on-devices)

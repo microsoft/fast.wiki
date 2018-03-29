@@ -1,7 +1,7 @@
 [Getting started](https://github.com/Microsoft/fast-dna/wiki)
 * [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 
-Development Workflow
+Development
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)
 * [Create a new branch](https://github.com/Microsoft/fast-dna/wiki/create-a-new-branch)
 * [Saving work in progress](https://github.com/Microsoft/fast-dna/wiki/saving-work-in-progress)

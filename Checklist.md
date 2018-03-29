@@ -1,5 +1,8 @@
-This checklist can help improve quality when building for the web.
+This checklist may be used to streamline the process for reaching quality.
 
+Prior to reviewing with key stakeholders, it's recommended to perform this series of tests to build the confidence that you've met your customers' expectations and are able to deliver improved experiences.
+
+## Testing checklist for the Web
 1. Test each page for design and content issues
     1. Test screen sizes from viewport 1 to 6
     2. Test screen orientations
@@ -28,3 +31,15 @@ This checklist can help improve quality when building for the web.
     6. Test for text only
     6. Test with a screen reader
     7. Test with VoiceOver
+
+## Setup reviews
+After development is complete it's a good idea to meet with key stakeholders for buy-in and acceptance. The following reviews can ensure everyone has time to evaluate and provide feedback prior to delivery.
+
+• Perform a design review
+• Perform a content review
+• Perform a functional review
+• Perform a performance review
+• Perform code reviews
+
+## Finalization
+Once you have finished the items above, your feature is complete and ready for completing the Pull Request.

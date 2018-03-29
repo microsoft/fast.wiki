@@ -1,6 +1,9 @@
 [Getting started](https://github.com/Microsoft/fast-dna/wiki)
 * [Packages](https://github.com/Microsoft/fast-dna/wiki/packages)
-* [Contributing]()
+
+Contributors guidance
+* [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issues-guidance)
+* [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-requests-guidance)
 
 Policies
 * [Licensing](https://github.com/Microsoft/fast-dna/blob/master/LICENSE)

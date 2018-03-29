@@ -1,4 +1,6 @@
-1. When saving work that is in progress, it's best practice to actively commit to your feature branch when it feels best to "save" your work. These commits should be squashed or amended before the final Pull Request is submitted.
+
+1. Use `git add --all` or `git add .` to prepare your work for committing
+2. When saving work that is in progress, it's best practice to actively commit to your feature branch when it feels best to "save" your work. These commits should be squashed or amended before the final Pull Request is submitted.
 ```bash
 $ git commit -m "wip"
 ```

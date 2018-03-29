@@ -16,3 +16,4 @@ Quality
 
 Testing
 * [On devices](https://github.com/Microsoft/fast-dna/wiki/Testing-on-devices)
+* [Web Checklist](https://github.com/Microsoft/fast-dna/wiki/Web-checklist)

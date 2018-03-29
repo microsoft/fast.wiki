@@ -1,9 +1,9 @@
 Development Process
-* [Update from origin](https://github.com/Microsoft/fast-dna/wiki/Update-from-origin)
-* [Create a new branch](https://github.com/Microsoft/fast-dna/wiki/Create-a-new-branch)
-* [Saving work in progress]()
+* [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)
+* [Create a new branch](https://github.com/Microsoft/fast-dna/wiki/create-a-new-branch)
+* [Saving work in progress](https://github.com/Microsoft/fast-dna/wiki/saving-work-in-progress)
 * [Rebasing on master](https://github.com/Microsoft/fast-dna/wiki/Resolving-Git-conflicts)
-* [Repository cheat sheet]()
+* [Repository cheat sheet](https://github.com/Microsoft/fast-dna/wiki/repository-cheat-sheet)
 
 Quality
 * [Accessibility](https://github.com/Microsoft/fast-dna/wiki/Accessibility)

@@ -3,7 +3,7 @@ Development Workflow
 * [Create a new branch](https://github.com/Microsoft/fast-dna/wiki/create-a-new-branch)
 * [Saving work in progress](https://github.com/Microsoft/fast-dna/wiki/saving-work-in-progress)
 * [Resolving conflicts](https://github.com/Microsoft/fast-dna/wiki/Resolving-conflicts)
-* [Cleaing repository](https://github.com/Microsoft/fast-dna/wiki/repository-clean-sheet)
+* [Cleaning repositories](https://github.com/Microsoft/fast-dna/wiki/cleaning-repositories)
 
 Quality
 * [Accessibility](https://github.com/Microsoft/fast-dna/wiki/Accessibility)

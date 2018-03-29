@@ -13,7 +13,7 @@ $ git pull
 ```
 3. Switch to your feature branch
 ```bash
-$ git checkout <branch name>
+$ git checkout <feature-branch-name>
 ```
 4. Rebase your feature branch onto master
 ```bash

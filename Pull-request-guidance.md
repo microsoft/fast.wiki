@@ -1,0 +1,60 @@
+## Pull request guidance
+When landing a pull request ("PR"), individuals must modify the original commit message to include comprehenisve details regarding their request. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
+
+* Approval by at least one collaborator who then assumes all responsibility.
+
+Commit and merge messages take inspiration from [conventional commits](https://conventionalcommits.org/) and have been modified meeting the requirements.
+
+### Formatting title
+**`<type>`** is required to be at least one of the following:
+- build: Changes that affect the build system or external dependencies
+- docs: Documentation changes
+- feat: Adding or changing a feature
+- fix: Fixing an issue / bug
+- refactor: Architectural changes that do not address a bug or feature
+- test: Adding or changing test infrastructure
+
+**`<scope>`** is optionally included when changes impact an area, feature, or package. 
+- Use component name (e.g. button, hyperlink)
+- Use pattern name (e.g. banner, additional-information)
+- Use package name (e.g. fast-development-site)
+
+**`<description>`** is required and speaks to what the user gets from this PR.
+- Use single line
+- Use lowercase
+- Use imperative, present tense (e.g.: fix, not fixes)
+- Use single sentence without sentence casing and no period at the end
+
+Accepted title format
+```
+<type>(<scope>): <description>
+```
+
+Example titles
+```
+feat(button): add a border radius to button
+```
+
+### Formatting messages
+Optionally, include more detail in the message.
+`<body>` is used to provide clarity and context to the description. 
+`<footer>` is used to provide additional metadata about the pull request such as issue fixing (fix #19, close #19, resolve #19).
+
+Accepted message format
+```
+<body>
+
+<footer>
+```
+
+Example message
+```
+Sequence indicators markup was moved from being located after the slider markup to at the top for improved accessibility because the screen reader can read all of the slide options individually before interacting with the slider.
+
+fix #915,#920
+close #213
+resolve #429
+```
+
+### Github pull request commenting
+Add a comment with the issue number per the [github closing issue keywords](https://help.github.com/articles/closing-issues-using-keywords/)

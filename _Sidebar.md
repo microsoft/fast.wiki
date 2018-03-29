@@ -7,7 +7,7 @@ Community policies
 * [Contributions](https://github.com/Microsoft/fast-dna/blob/master/CONTRIBUTING.md)
 * [Code of Conduct](https://github.com/Microsoft/fast-dna/blob/master/CODE_OF_CONDUCT.md)
 
-Contributors guidance
+Contributor guidance
 * [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
 * [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
 * [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)

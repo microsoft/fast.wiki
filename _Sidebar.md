@@ -3,7 +3,7 @@
 
 Contributors guidance
 * [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
-* [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-requests-guidance)
+* [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
 
 Policies
 * [Licensing](https://github.com/Microsoft/fast-dna/blob/master/LICENSE)

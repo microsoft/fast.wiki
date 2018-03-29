@@ -1,28 +1,30 @@
 This checklist can help improve quality when building for the web.
 
-1. Test with progressive enhancement.
-2. Test each control for accessibility issues. 
-3. Test each page for module/component design and content issues.
-    1. Test screen sizes
-    2. Test orientations
-        1. Portrait
-	2. Landscape
-    3. Test how words wrap
+1. Test each page for design and content issues
+    1. Test screen sizes from viewport 1 to 6
+    2. Test screen orientations
+       1. Portrait
+       2. Landscape
+    3. Test word length and case
         1. Test smallest amount of text
-			ii. Test largest amount of text
-			iii. All caps and case sensitivity
-		d. Localize your testing to using the language toolbar (LTR/RTL)
-			i. English
-			ii. Arabic 
-			iii. Russian
-			iv. French
-			v. Japanese
-		e. Zoom your browser from 200% and 25%
-	4. Test complete browser matrix 
-	5. Test for keyboard accessibility
-	6. Test for Mouse only interaction 
-	7. Test for Touch interaction
-	8. Turn on High Contrast Mode on the operating system.
-	9. Turn off Images. Still accessible?
-	10. Test with preferred screen reader
-Test with iOS Voice Over Screen reader.
+        2. Test largest amount of text
+        3. Case sensitivity
+4. Test for localization (RTL, LTR)
+    1. English
+    2. Arabic
+    3. Russian
+    4. French
+    5. Japanese
+    6. Korean
+2. Test for progressive enhancement
+    1. Test complete browser matrix
+    2. Test for zooming browser from 200% and 25% 
+3. Test each component and pages for accessibility issues
+    1. Test for keyboard accessibility
+    2. Test for Mouse only interaction 
+    3. Test for Touch interaction
+    4. Test with High Contrast of OS
+    5. Test without images
+    6. Test for text only
+    6. Test with a screen reader
+    7. Test with VoiceOver

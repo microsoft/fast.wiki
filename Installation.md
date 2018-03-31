@@ -1,4 +1,3 @@
-## Development workflow
 Clone the repository, `cd` into the project, install [Lerna](https://github.com/lerna/lerna) and install dependencies:
 
 ```shell

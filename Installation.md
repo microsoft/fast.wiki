@@ -18,4 +18,7 @@ Each package in FAST-DNA has its own unique requirements and commands, but the f
 - `npm run unit-tests` runs all unit-tests.
 - `npm run test` runs all processes required to pass prior to check-in. Generally includes building, linting, and unit-testing.
 
-To run these processes across *all* projects, substitute `lerna` for `npm`. eg, `lerna run test`.
+To run these processes across *all* projects, substitute `npm` for `lerna`.
+```bash
+$ lerna run test
+```

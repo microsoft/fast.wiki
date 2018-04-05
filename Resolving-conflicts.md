@@ -30,4 +30,7 @@ $ git push origin <feature branch> -f
 ```
 
 `-f` or `--force` should only be used after rebasing.
-More info: [Rebasing vs Merging](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)
+
+
+***
+*more info:* [Rebasing vs Merging](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)

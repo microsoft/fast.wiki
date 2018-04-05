@@ -26,8 +26,8 @@ $ git rebase --continue
 ```
 6. Push your rebased changes to GitHub
 ```bash
-$ git push origin <feature branch> --force
+$ git push origin <feature branch> -f
 ```
 
-`--force` should only be used on the first push to GitHub. 
+`-f` or `--force` should only be used after rebasing.
 More info: [Rebasing vs Merging](https://www.atlassian.com/git/tutorials/merging-vs-rebasing)

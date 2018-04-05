@@ -32,5 +32,5 @@ Our philosophy is a blended approach where you can feel confident in the amount 
 We've chosen to use [Code Climate](https://docs.codeclimate.com/docs/getting-started-test-coverage) which integrates with GitHub and leverages the built in build system already running Jest to retrieve and publish information on code and test coverage as part of the continuous integration process. [Jest](https://facebook.github.io/jest/) now includes [Istanbul](https://github.com/gotwarlost/istanbul/tree/master/lib/report) by default, to capture and report on coverage.
 
 
-
-
+## Resources
+[Mock is a code smell](https://medium.com/javascript-scene/mocking-is-a-code-smell-944a70c90a6a)

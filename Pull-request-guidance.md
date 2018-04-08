@@ -58,3 +58,6 @@ resolve #429
 
 ### Github pull request commenting
 Add a comment with the issue number per the [github closing issue keywords](https://help.github.com/articles/closing-issues-using-keywords/)
+
+### Interim commits
+The above outlines the format for the **final** commit, but collaborators will have many interim commits while working on their branch. These commits should succinct, concise and consistent for best readability. Remember, a diff will tell you _what_ changed in a commit, but only the commit message can properly tell you _why_.

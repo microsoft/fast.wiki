@@ -1,15 +1,15 @@
 Clone the repository, `cd` into the project, install [Lerna](https://github.com/lerna/lerna) and install dependencies:
 
 ```shell
-git clone https://github.com/Microsoft/fast-dna.git
-cd fast-dna
-npm install --global lerna
-npm install
+$ git clone https://github.com/Microsoft/fast-dna.git
+$ cd fast-dna
+$ npm install --global lerna
+$ npm install
 ```
 
 Install all Lerna dependencies:
 ```shell
-lerna bootstrap
+$ lerna bootstrap
 ```
 
 Each package in FAST-DNA has its own unique requirements and commands, but the following commands are relatively standard across all packages:

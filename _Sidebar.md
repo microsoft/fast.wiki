@@ -32,3 +32,4 @@ Testing guidance
 
 Getting help
 * [Troubleshooting](https://github.com/Microsoft/fast-dna/wiki/troubleshooting)
+* [Upgrading](https://github.com/Microsoft/fast-dna/wiki/upgrading)

@@ -1,6 +1,3 @@
-## First run experience
-To get up and running following [this guidance](https://github.com/Microsoft/fast-dna/wiki/installation).
-
 ## Continuous development
 All "packages" share common script names for consistency. Additionally, each package has a readme to clearly define its own requirements for managing and doing work.
 

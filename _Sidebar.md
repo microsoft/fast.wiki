@@ -24,6 +24,7 @@ Quality guidance
 * [Accessibility](https://github.com/Microsoft/fast-dna/wiki/accessibility)
 * [Coding standards](https://github.com/Microsoft/fast-dna/wiki/coding-standards)
 * [Localization](https://github.com/Microsoft/fast-dna/wiki/localization)
+* [Technology evaluation](https://github.com/Microsoft/fast-dna/wiki/technology-evaluation)
 
 Testing guidance
 * [The process](https://github.com/Microsoft/fast-dna/wiki/the-process)

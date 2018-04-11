@@ -1,4 +1,3 @@
-## Continuous development
 All "packages" share common script names for consistency. Additionally, each package has a readme to clearly define its own requirements for managing and doing work.
 
 As a mono-repository whenever package files change the symbolic links will require updating.

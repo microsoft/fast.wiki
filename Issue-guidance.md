@@ -1,8 +1,8 @@
 ## Issue guidance
-Well crafted issues improve the speed at which work can be triaged, understood, and completed. It's requested that details be included with each issue.
+Well crafted issues improve the speed at which work can be triaged, understood, and completed. To help guide this process an [issue template](https://github.com/Microsoft/fast-dna/blob/master/.github/issue_template.md) exists in the `.github` directory.
 
-```
-### Expected behavior 
+```markdown
+### Expected behavior
 
 ### Actual behavior
 
@@ -16,6 +16,5 @@ Well crafted issues improve the speed at which work can be triaged, understood, 
 * Include page URL: 
 * Include localization: 
 
-*Attach any helpful screenshots or videos to expedite the process.*
+_Attach any helpful screenshots or videos to expedite the process._
 ```
-

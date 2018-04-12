@@ -35,11 +35,11 @@ Prior to reviewing with key stakeholders, it's recommended to perform this serie
 ## Setup reviews
 After development is complete it's a good idea to meet with key stakeholders for buy-in and acceptance. The following reviews can ensure everyone has time to evaluate and provide feedback prior to delivery.
 
-• Perform a design review
-• Perform a content review
-• Perform a functional review
-• Perform a performance review
-• Perform code reviews
+* Perform a design review
+* Perform a content review
+* Perform a functional review
+* Perform a performance review
+* Perform code reviews
 
 ## Finalization
 Once you have finished the items above, your feature is complete and ready for completing the Pull Request.

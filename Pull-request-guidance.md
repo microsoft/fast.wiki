@@ -61,3 +61,13 @@ Add a comment with the issue number per the [github closing issue keywords](http
 
 ### Interim commits
 The above outlines the format for the **final** commit, but collaborators will have many interim commits while working on their branch. These commits should be succinct, concise, and consistent for best readability. Remember, a diff will tell you _what_ changed in a commit, but only the commit message can properly tell you _why_.
+
+Typical interim commits may look like the following:
+
+```bash
+5ba3db6 Adds basic toggle shape
+84564a0 Adds MSFT styles
+e142fd1 Rebase with master
+887815f Updates toggle documentation
+ac8326d Fixes tslint errors
+```

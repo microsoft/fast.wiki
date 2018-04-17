@@ -15,8 +15,8 @@ FAST-DNA is an accelerator for anyone using the distributed NPM packages. In ord
 Dependencies are purposely limited to simplify the upgrade cycle. Due to the constantly changing nature of web technologies, it’s imperative to update more frequently with less friction and without customer impact.
 
 The dependencies only apply to the design language packages. For example, [FAST components react msft](https://github.com/Microsoft/fast-dna/tree/master/packages/fast-components-react-msft).
-* [picturefill.min.js](http://scottjehl.github.io/picturefill) for browser feature detection.
-* [modernizr.min.js](https://modernizr.com) controls responsive images based on a variety of screen sizes, viewports, size, and resolutions.
+* [picturefill.min.js](http://scottjehl.github.io/picturefill) controls responsive images based on a variety of screen sizes, viewports, size, and resolutions.
+* [modernizr.min.js](https://modernizr.com) for browser feature detection.
 
 ## Component building blocks
 Building blocks include all the parts (patterns, layouts, and components) used to construct Web site and application experiences. Components include default styles and behaviors applied regardless of where on the page the component is located. 

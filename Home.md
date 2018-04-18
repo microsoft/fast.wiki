@@ -15,8 +15,17 @@ FAST-DNA is an accelerator for anyone using the distributed NPM packages. In ord
 Dependencies are purposely limited to simplify the upgrade cycle. Due to the constantly changing nature of web technologies, it’s imperative to update more frequently with less friction and without customer impact.
 
 The dependencies only apply to the design language packages. For example, [FAST components react msft](https://github.com/Microsoft/fast-dna/tree/master/packages/fast-components-react-msft).
-* [picturefill.min.js](http://scottjehl.github.io/picturefill) controls responsive images based on a variety of screen sizes, viewports, size, and resolutions.
 * [modernizr.min.js](https://modernizr.com) for browser feature detection.
+
+### Suggested Dependencies
+
+#### Picturefill
+FAST-DNA makes use of browser-native [responsive image](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) features, which tailor the delivery of image sources to best suit the image’s position in a layout, as well as the user’s viewport size and display densities.
+
+These markup patterns may not be supported in all browsing contexts—most notably, IE 11. The native fallback pattern built into these markup patterns (rendering the inner `img` element’s `src`, in the event that the `picture` element and/or `srcset` attribute aren’t recognized by the browser) ensures these users will receive a representative image, though not one optimized to conserve bandwidth and improve rendering performance.
+
+To ensure efficient delivery of image assets to older browsing contexts, we recommend use of the [Picturefill](https://scottjehl.github.io/picturefill/) polyfill.
+
 
 ## Component building blocks
 Building blocks include all the parts (patterns, layouts, and components) used to construct Web site and application experiences. Components include default styles and behaviors applied regardless of where on the page the component is located. 

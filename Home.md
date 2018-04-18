@@ -17,7 +17,7 @@ Dependencies are purposely limited to simplify the upgrade cycle. Due to the con
 The dependencies only apply to the design language packages. For example, [FAST components react msft](https://github.com/Microsoft/fast-dna/tree/master/packages/fast-components-react-msft).
 * [modernizr.min.js](https://modernizr.com) for browser feature detection.
 
-### Suggested Dependencies
+### Support Considerations
 
 #### Picturefill
 FAST-DNA makes use of browser-native [responsive image](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) features, which tailor the delivery of image sources to best suit the image’s position in a layout, as well as the user’s viewport size and display densities.

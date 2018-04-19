@@ -8,7 +8,6 @@ These guidelines help to improve readability and maintainability for consistency
 ## Naming Conventions
 * Avoid all abbreviations, except where common industry acronyms
 * Use names that are clear and intuitive
-* Use multiple names with hyphen delimiters
 * Use semantic names instead of presentational
 
 ### JSS class-name contracts

@@ -12,7 +12,7 @@ These guidelines help to improve readability and maintainability for consistency
 * Use semantic names instead of presentational
 
 ### JSS class-name contracts
-JSS class-name contracts follow a BEM-like convention. Please reference (http://getbem.com/naming/)[http://getbem.com/naming/] to learn more about the naming concepts.
+JSS class-name contracts follow a BEM-like convention. Please reference [http://getbem.com/naming/](http://getbem.com/naming/) to learn more about the naming concepts.
 
 We have adjusted BEM slightly to transition it to work well in JavaScript. Because dashes (the character used to delimitate *modifiers*) cannot be used as JavaScript object keys without using string literals, we've changed our BEM names to be constructed out of purely underscores. A single underscore separates an element from a block while two underscores separate a modifier from a block or element.
 

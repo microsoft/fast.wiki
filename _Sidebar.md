@@ -12,6 +12,7 @@ Contributor guidance
 * [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
 * [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
 * [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)
+* [Issues](https://github.com/Microsoft/fast-dna/wiki/issues)
 
 Git guidance
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)

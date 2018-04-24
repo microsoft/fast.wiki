@@ -10,17 +10,22 @@ These guidelines help to improve readability and maintainability for consistency
 * Use names that are clear and intuitive
 * Use semantic names instead of presentational
 
-### JSS class-name contracts
-JSS class-name contracts follow a BEM-like convention. Please reference [http://getbem.com/naming/](http://getbem.com/naming/) to learn more about the naming concepts.
+### JSS (JavaScript Style Sheets)
+JSS class-name contracts follow a [BEM-like](http://getbem.com/naming/) convention.
 
-We have adjusted BEM slightly s that it works well in JavaScript. Because dashes (the character used to delimitate *modifiers*) cannot be used as JavaScript object keys without using string literals, we've changed our BEM names to be constructed out of purely underscores. A single underscore separates an element from a block while two underscores separate a modifier from a block or element.
+BEM for FAST-DNA is slightly modified because dashes (the character used to delimit *modifiers*) cannot be used as JavaScript object keys without using string literals. So, underscores are used instead. A single underscore separates an element from a block while two underscores separate a modifier from a block or element.
 
+BEM example
 ```
-BEM:  block__element--modifier
-FAST: block_element__modifier
+block__element--modifier
 ```
 
-Within a block, element, or modifier, words should be camelCased:
+FAST-DNA example
+```
+block_element__modifier
+```
+
+Within a block, element, or modifier, words should be camelCased
 ```
 anotherBlock_anotherElement__anotherModifier
 ```
@@ -34,12 +39,12 @@ anotherBlock_anotherElement__anotherModifier
 ## Code commenting
 * For work to commplete later use `// TODO <issue number>: <title>`
 * For work considered a hack use `// HACK <issue number>: <title>`
-* Be verbose and do explain what you're doing and why you're doing it.
+* Be verbose and do explain what you're doing and why you're doing it
 * Use `//` for single line comment blocks
 * Use ` /* */` for multiple line comment blocks
 
 ## HTML
 ### Elements
-* Use lower case HTML attributes, class names and identifiers
-* Use Hungarian notation (e.g. frmShop) for id's
+* Use lower case HTML attributes excluding class names as described above
+* Use Hungarian notation (e.g. frmShop) for unique identifiers
 

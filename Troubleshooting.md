@@ -10,3 +10,6 @@ Then retest, to determine if the issues have been resolved.
 ```bash
 $ lerna run test
 ```
+
+## "Unknown character in JSON at line *" error
+This usually means that there was a bad merge in a package-lock file. Run `$ node build/clean-package-locks.js` and rebuild.

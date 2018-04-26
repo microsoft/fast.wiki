@@ -3,8 +3,8 @@ Clone the repository, `cd` into the project, install [Lerna](https://github.com/
 ```shell
 $ git clone https://github.com/Microsoft/fast-dna.git
 $ cd fast-dna
-$ npm install --global lerna
-$ npm install
+$ npm i --global lerna
+$ npm i
 ```
 
 Install all Lerna dependencies:

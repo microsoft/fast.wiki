@@ -1,7 +1,7 @@
 ## Pull request guidance
-When landing a pull request ("PR"), individuals must modify the original commit message to include comprehenisve details regarding their request. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
+When landing a pull request ("PR"), individuals must modify the original commit message to include comprehensive details regarding their request. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
 
-* Approval by at least one collaborator who then assumes all responsibility.
+* Approval by at least two collaborator who then assumes all responsibility.
 
 Commit and merge messages take inspiration from [conventional commits](https://conventionalcommits.org/) and have been modified meeting the requirements.
 
@@ -10,7 +10,7 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 - build: Changes that affect the build system or external dependencies
 - docs: Documentation changes
 - feat: Adding or changing a feature
-- fix: Fixing an issue / bug
+- fix: Fixing an issue/bug
 - refactor: Architectural changes that do not address a bug or feature
 - test: Adding or changing test infrastructure
 
@@ -65,7 +65,7 @@ The above outlines the format for the **final** commit, but collaborators will h
 Typical interim commits may look like the following:
 
 ```bash
-5ba3db6 Adds basic toggle shape
+5ba3db6 Adds toggle markup
 84564a0 Adds MSFT styles
 e142fd1 Rebase with master
 887815f Updates toggle documentation

@@ -2,11 +2,6 @@ Getting started
 * [Installation](https://github.com/Microsoft/fast-dna/wiki/installation)
 * [NPM packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 
-Community policies
-* [Licensing](https://github.com/Microsoft/fast-dna/blob/master/LICENSE)
-* [Contributions](https://github.com/Microsoft/fast-dna/blob/master/CONTRIBUTING.md)
-* [Code of Conduct](https://github.com/Microsoft/fast-dna/blob/master/CODE_OF_CONDUCT.md)
-
 Contributor guidance
 * [Development](https://github.com/Microsoft/fast-dna/wiki/continuous-development)
 * [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
@@ -36,3 +31,8 @@ Testing guidance
 Getting help
 * [Troubleshooting](https://github.com/Microsoft/fast-dna/wiki/troubleshooting)
 * [Upgrading](https://github.com/Microsoft/fast-dna/wiki/upgrading)
+
+Community policies
+* [Licensing](https://github.com/Microsoft/fast-dna/blob/master/LICENSE)
+* [Contributions](https://github.com/Microsoft/fast-dna/blob/master/CONTRIBUTING.md)
+* [Code of Conduct](https://github.com/Microsoft/fast-dna/blob/master/CODE_OF_CONDUCT.md)

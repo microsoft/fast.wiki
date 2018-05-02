@@ -3,7 +3,7 @@ When landing a pull request ("PR"), individuals must modify the original commit 
 
 * Approval by at least two collaborator who then assumes all responsibility.
 
-Commit and merge messages take inspiration from [conventional commits](https://conventionalcommits.org/) and have been modified meeting the requirements.
+Commit and merge messages take inspiration from [conventional commits](https://conventionalcommits.org/) and [conventional commits Angular](https://github.com/conventional-changelog-archived-repos/conventional-changelog-angular/blob/master/convention.md) have been modified meeting the requirements.
 
 ### Formatting title
 **`<type>`** is required to be at least one of the following:
@@ -54,7 +54,10 @@ Sequence indicators markup was moved from being located after the slider markup 
 fix #915,#920
 close #213
 resolve #429
+
+BREAKING CHANGE: This fix will break existing code bases.
 ```
+
 
 ### Github pull request commenting
 Add a comment with the issue number per the [github closing issue keywords](https://help.github.com/articles/closing-issues-using-keywords/)

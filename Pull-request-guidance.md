@@ -38,7 +38,7 @@ feat(button): add a border radius to button
 ### Formatting messages
 Optionally, include more detail in the message.
 `<body>` is used to provide clarity and context to the description. 
-`<footer>` is used to provide additional metadata about the pull request such as issue fixing (fix #19, close #19, resolve #19).
+`<footer>` is used to provide additional metadata about the pull request such as issue fixing (fix #19, close #19, resolve #19). Additionally, is used to denote breaking changes.
 
 Accepted message format
 ```

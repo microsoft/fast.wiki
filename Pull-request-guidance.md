@@ -17,7 +17,8 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 **`<scope>`** is optionally included when changes impact an area, feature, or package. 
 - Use component name (e.g. button, hyperlink)
 - Use pattern name (e.g. banner, additional-information)
-- Use package name (e.g. fast-development-site)
+- Use site name (e.g. creator, docs)
+- Use utility/tool name (e.g. jss-manager, ts-lint)
 
 **`<description>`** is required and speaks to what the user gets from this PR.
 - Use single line

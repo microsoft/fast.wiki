@@ -65,14 +65,14 @@ BREAKING CHANGE: This fix will break existing code bases.
 Add a comment with the issue number per the [github closing issue keywords](https://help.github.com/articles/closing-issues-using-keywords/)
 
 ### Interim commits
-The above outlines the format for the **final** commit, but collaborators will have many interim commits while working on their branch. These commits should be succinct, concise, and consistent for best readability. Remember, a diff will tell you _what_ changed in a commit, but only the commit message can properly tell you _why_.
+The above outlines the format for the **final** commit, but collaborators will have many interim commits while working on their branch. These commits should be succinct, concise, and consistent for best readability. And always remember, a diff will tell you _what_ changed in a commit, but only the commit message can properly tell you _why_.
 
 Typical interim commits may look like the following:
 
 ```bash
-5ba3db6 Adds toggle markup
+5ba3db6 Alters toggle markup for accessibility
 84564a0 Adds MSFT styles
 e142fd1 Rebase with master
-887815f Updates toggle documentation
+887815f Updates toggle documentation to be more succinct
 ac8326d Fixes tslint errors
 ```

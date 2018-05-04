@@ -69,7 +69,7 @@ The above outlines the format for the **final** commit, but collaborators will h
 
 Typical interim commits may look like the following:
 
-```bash
+```terminal
 5ba3db6 Alters toggle markup for accessibility
 84564a0 Adds MSFT styles
 e142fd1 Rebase with master

@@ -8,6 +8,7 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 ### Formatting title
 **`<type>`** is required to be at least one of the following:
 - build: Changes that affect the build system or external dependencies
+- chore: Internal changes unreleated to the others.
 - docs: Documentation changes
 - feat: Adding or changing a feature
 - fix: Fixing an issue/bug

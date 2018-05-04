@@ -24,7 +24,7 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 **`<description>`** is required and speaks to what the user gets from this PR.
 - Use single line
 - Use lowercase
-- Use imperative, present tense (e.g.: fix, not fixes)
+- Use imperative, present tense (e.g. fix, not fixes)
 - Use single sentence without sentence casing and no period at the end
 
 Accepted title format

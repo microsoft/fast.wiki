@@ -11,6 +11,11 @@ To run all tests on all packages.
 $ lerna run test
 ```
 
+To update snapshot tests for all packages with snapshots.
+```bash
+$ lerna run unit-tests:update
+```
+
 To run `tslint` on all TypeScript in a single package.
 ```bash
 $ npm run tslint
@@ -29,4 +34,9 @@ $ npm run unit-tests
 To run all tests on a single package.
 ```bash
 $ npm run test
+```
+
+To update snapshot tests for a package that has snapshots test.
+```bash
+$ npm run unit-tests:update
 ```

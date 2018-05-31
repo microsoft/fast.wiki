@@ -6,8 +6,8 @@ Projects that have been released for open source are available on GitHub and any
 
 For support:
 * Submit [for help](https://stackoverflow.com/questions/tagged/fast-dna) 
-* Submit [feature requests](https://github.com/Microsoft/fast-dna/issues/new?labels=feature%20:%20request)
-* Submit [feature questions](https://github.com/Microsoft/fast-dna/issues/new?labels=feature%20:%20question)
+* Submit [feature requests / bugs / issues](https://github.com/Microsoft/fast-dna/issues/new/choose)
+* Join the community [on Discord](https://discord.gg/FcSNfg4)
 
 These packages that are available on [NPM](https://www.npmjs.com/search?q=@microsoft/fast-&page=1&ranking=optimal) with a `@microsoft/fast-` namespace prepended.
 

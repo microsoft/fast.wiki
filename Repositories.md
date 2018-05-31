@@ -1,11 +1,11 @@
 ## Repositories
-Some repositories are privately hosted on [Visual Studio Team Services](https://fluentweb.visualstudio.com/Fluent%20Web) and others are publicly hosted on [GitHub](https://github.com/Microsoft/fast-dna).
+Repositories are hosted privately on [Visual Studio Team Services](https://fluentweb.visualstudio.com/Fluent%20Web), and others are hosted publicly on [GitHub](https://github.com/Microsoft/fast-dna).
 
 ### Public
-Projects that have been released for open source are available on GitHub and anyone can contributue with an active account. Those wishing to collaborate can do so by invitation.
+Released open source projects are available on GitHub, and anyone with an active GitHub account can contribute. Those wishing to collaborate can do so by invitation.
 
 For support:
-* Submit [for help](https://stackoverflow.com/questions/tagged/fast-dna) 
+* Ask [for help](https://stackoverflow.com/questions/tagged/fast-dna) 
 * Submit [feature requests / bugs / issues](https://github.com/Microsoft/fast-dna/issues/new/choose)
 * Join the community [on Discord](https://discord.gg/FcSNfg4)
 

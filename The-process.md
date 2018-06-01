@@ -41,7 +41,7 @@ After development is complete it's a good idea to meet with key stakeholders for
 * Perform a performance review
 * Perform code reviews
 
-Use [ngrok](https://ngrok.com/) to securely tunnel your localhost to send test links, test on virtual machines or test on other physical devices. When tunneling react pages, use the following format (replacing 7001 with your port):
+Use [ngrok](https://ngrok.com/) to securely tunnel your localhost to send test links, test on virtual machines, or test on other physical devices. When tunneling react pages, use the following format (replacing 7001 with your port):
 `ngrok http -host-header=localhost 7001` 
 
 ## Finalization

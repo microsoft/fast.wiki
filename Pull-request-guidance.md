@@ -1,7 +1,7 @@
 ## Pull request guidance
 When landing a pull request ("PR"), individuals must modify the original commit message to include comprehensive details regarding their request. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
 
-* Approval by at least two collaborator who then assumes all responsibility.
+* Approval by at least two collaborators who then assume all responsibility.
 
 Commit and merge messages take inspiration from [conventional commits](https://conventionalcommits.org/) and [conventional commits Angular](https://github.com/conventional-changelog-archived-repos/conventional-changelog-angular/blob/master/convention.md) have been modified meeting the requirements.
 

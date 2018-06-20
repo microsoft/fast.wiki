@@ -1,6 +1,6 @@
-This page shares the team's opinion on how to evaluate software, packages, and utilities for use on the web to instill confidence and stability over the life of an open source project.
+This document discusses how to evaluate software, packages, and utilities for use on the web to instill confidence and stability over the life of an open source project.
 
-Choices that are made during the evaluation of technology are critical to the success of the project. Decisions should be made based on the requirements and foresight of 1, 3, 5 years and beyond.
+Choices that are made during the evaluation of technology are critical to the success of the project. Decisions should be made based on the requirements and foresight of 1, 3, 5 years, and beyond.
 
 Sound architectural practices and patterns can help to improve the art of refactoring and upgrading seamlessly over time at lower-cost and lower-risk.
 

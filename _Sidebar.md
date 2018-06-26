@@ -1,4 +1,5 @@
 Getting started
+* [Prerequisite](https://github.com/Microsoft/fast-dna/wiki/prerequisites)
 * [Installation](https://github.com/Microsoft/fast-dna/wiki/installation)
 * [NPM packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 

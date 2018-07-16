@@ -16,15 +16,14 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 - test: Adding or changing test infrastructure
 
 **`<scope>`** is optionally included when changes impact an area, feature, or package. 
-- Use component name (e.g. button, hyperlink)
+- Use the component name (e.g. button, hyperlink)
 - Use pattern name (e.g. banner, additional-information)
-- Use site name (e.g. creator, docs)
-- Use utility/tool name (e.g. jss-manager, ts-lint)
+- Use package name without prefixed 'fast-' (e.g. ts-lint, jss-manager, components-react-msft)
 
 **`<description>`** is required and speaks to what the user gets from this PR.
 - Use single line
 - Use lowercase
-- Use imperative, present tense (e.g. fix, not fixes)
+- Use imperative, present tense (e.g. `fix`, not `fixes`)
 - Use single sentence without sentence casing and no period at the end
 
 Accepted title format
@@ -35,6 +34,8 @@ Accepted title format
 Example titles
 ```
 feat(button): add a border radius to button
+chore(components-react-msft): add unit-tests for all components
+fix(button): update to 3px border radius
 ```
 
 ### Formatting messages

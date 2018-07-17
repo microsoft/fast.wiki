@@ -60,7 +60,7 @@ fix #915,#920
 close #213
 resolve #429
 
-BREAKING CHANGE: This fix will break existing code bases.
+BREAKING CHANGE: This fix will break the existing code in such a way...
 ```
 
 

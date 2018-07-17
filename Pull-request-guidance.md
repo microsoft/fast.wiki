@@ -18,7 +18,7 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 **`<scope>`** is optionally included when changes impact an area, feature, or package. 
 - Use the component name (e.g. button, hyperlink)
 - Use pattern name (e.g. banner, additional-information)
-- Use package name without prefixed 'fast-' (e.g. ts-lint, jss-manager, components-react-msft)
+- Use package name (e.g. fast-ts-lint, fast-jss-manager, fast-components-react-msft)
 
 **`<description>`** is required and speaks to what the user gets from this PR.
 - Use single line
@@ -34,7 +34,7 @@ Accepted title format
 Example titles
 ```
 feat(button): add a border radius to button
-chore(components-react-msft): add unit-tests for all components
+chore(fast-components-react-msft): add unit-tests for all components
 fix(button): update to 3px border radius
 ```
 

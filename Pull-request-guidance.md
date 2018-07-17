@@ -1,5 +1,5 @@
 ## Pull request guidance
-When landing a pull request ("PR"), individuals must modify the original commit message to include comprehensive details regarding their request. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
+When landing a pull request ("PR"), individuals must modify the original commit message to include comprehensive details. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
 
 * Approval by at least two collaborators who then assume all responsibility.
 
@@ -23,8 +23,9 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 **`<description>`** is required and speaks to what the user gets from this PR.
 - Use single line
 - Use lowercase
-- Use imperative, present tense (e.g. `fix`, not `fixes`)
+- Use imperative, present tense (e.g. `fix` not `fixes`)
 - Use single sentence without sentence casing and no period at the end
+- Avoid redundancy between the <title>, <scope>, and <description>
 
 Accepted title format
 ```
@@ -54,7 +55,7 @@ Accepted message format
 
 Example message
 ```
-Sequence indicators markup was moved from being located after the slider markup to at the top for improved accessibility because the screen reader can read all of the slide options individually before interacting with the slider.
+Sequence indicators markup is now located after the slider markup to at the top for improved accessibility because the screen reader can read all of the slide options individually before interacting with the slider.
 
 fix #915,#920
 close #213
@@ -77,5 +78,5 @@ Typical interim commits may look like the following:
 84564a0 Add MSFT styles
 e142fd1 Rebase with master
 887815f Remove toggle underline on hover
-ac8326d Fix tslint errors
+ac8326d Fix ts-lint errors
 ```

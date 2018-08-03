@@ -31,6 +31,10 @@ Prior to reviewing with key stakeholders, it's recommended to perform this serie
     6. Test for text only
     6. Test with a screen reader
     7. Test with VoiceOver
+4. Add component to a realistic page
+    1. Import and initialize component as an outside user would
+    2. Pass typical data to the component, including handled and unhandled props
+    3. Ensure component works in typical real-world cases
 
 ## Setup reviews
 After development is complete it's a good idea to meet with key stakeholders for buy-in and acceptance. The following reviews can ensure everyone has time to evaluate and provide feedback prior to delivery.

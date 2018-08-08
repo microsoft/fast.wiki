@@ -14,9 +14,6 @@ FAST-DNA is an accelerator for anyone using the distributed NPM packages. In ord
 ## Dependencies
 Dependencies are purposely limited to simplify the upgrade cycle. Due to the constantly changing nature of web technologies, it’s imperative to update more frequently with less friction and without customer impact.
 
-The dependencies only apply to the design language packages. For example, [FAST components react msft](https://github.com/Microsoft/fast-dna/tree/master/packages/fast-components-react-msft).
-* [modernizr.min.js](https://modernizr.com) for browser feature detection.
-
 ### Support considerations
 
 #### Picturefill

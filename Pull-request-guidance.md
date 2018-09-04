@@ -12,7 +12,6 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 - docs: Documentation changes
 - feat: Adding or changing a feature
 - fix: Update something to reflect some described change.
-- refactor: Architectural changes that do not address a bug or feature
 - test: Adding or changing test infrastructure
 
 **`<scope>`** is optionally included when changes impact an area, feature, or package. 

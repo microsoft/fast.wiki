@@ -50,3 +50,13 @@ Use [ngrok](https://ngrok.com/) to securely tunnel your localhost to send test l
 
 ## Finalization
 Once you have finished the items above, your feature is complete and ready for completing the Pull Request.
+
+## Comprehensive guidance
+You can read more from [Mozilla](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Introduction) on cross browser testing and processes.
+
+Where to report browser bugs?
+* [Firefox](https://bugzilla.mozilla.org/)
+* [Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/)
+* [Safari](https://bugs.webkit.org/)
+* [Chrome](https://bugs.chromium.org/p/chromium/issues/list)
+* [Opera](https://bugs.opera.com/wizard/desktop)

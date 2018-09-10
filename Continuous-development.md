@@ -40,3 +40,8 @@ To update snapshot tests for a package that has snapshots test.
 ```bash
 $ npm run unit-tests:update
 ```
+
+Most packages have a *watch* command that will rebuild the package's distribution when a file changes. This process can be useful when doing development across multiple packages.
+```bash
+npm run watch
+```

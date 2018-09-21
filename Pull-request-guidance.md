@@ -1,4 +1,3 @@
-## Pull request guidance
 When landing a pull request ("PR"), individuals must modify the original commit message to include comprehensive details. This detail along with other git history meta information deploys as part of the documentation changelog history. The PR process requires the following approvals to help achieve the highest level of quality.
 
 * Approval by at least two collaborators who then assume all responsibility.

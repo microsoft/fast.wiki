@@ -24,7 +24,7 @@ Commit and merge messages take inspiration from [conventional commits](https://c
 - Use lowercase
 - Use imperative, present tense (e.g. `fix` not `fixes`)
 - Use single sentence without sentence casing and no period at the end
-- Avoid redundancy between the '<title>, <scope>, and <description>'
+- Avoid redundant words in the title
 
 Accepted title format
 ```

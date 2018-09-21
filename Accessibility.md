@@ -26,7 +26,6 @@ The base component packages support IE10+ and all modern browsers.
 ### Find a bug in a browser?
 * [Edge](https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/)
 * [Chrome](https://www.chromium.org/for-testers/bug-reporting-guidelines)
-* [Narrator](https://microsoft.visualstudio.com/OS/_workitems?_a=new&witd=Bug) including path "OS\Core\DEP\UXP-User Experience Platform\Accessibility\Narrator"
 
 ## Progressive enhancement
 Progressive enhancement asks to use the minimal barriers to entry of the experience as the design foundation.

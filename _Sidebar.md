@@ -5,10 +5,9 @@ Getting started
 
 Contributor guidance
 * [Development](https://github.com/Microsoft/fast-dna/wiki/continuous-development)
-* [GitHub issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
+* [Issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
 * [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
 * [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)
-* [Issues](https://github.com/Microsoft/fast-dna/wiki/issues)
 * [Creating components](https://github.com/Microsoft/fast-dna/wiki/creating-components)
 
 Git guidance

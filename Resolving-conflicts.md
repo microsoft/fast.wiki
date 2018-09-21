@@ -1,7 +1,7 @@
 In the process of doing work, and while preparing code review, sometimes you have to resolve conflicts locally.
 	
 * **NEVER** pull master into your branch
-* **NEVER** `--force` push on master or GitHub
+* **NEVER** `--force` push on master branch
 
 1. Switch to master branch
 ```bash

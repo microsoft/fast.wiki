@@ -4,35 +4,27 @@ Each PR, analyzes changing code to automatically assign [Code Owners](https://gi
 
 ### Formatting title
 **`<type>`** is required to be at least one of the following:
-- build: Changes that affect the build system or external dependencies
-- chore: Internal changes unrelated to the others.
-- docs: Documentation changes
-- feat: Adding or changing a feature
-- fix: Update something to reflect some described change.
-- test: Adding or changing test infrastructure
+- chore: A change that does not impact distributed packages
+- feat: Adding, updating, or removing a feature
+- fix: A bug fix.
 
-**`<scope>`** is optionally included when changes impact an area, feature, or package. 
-- Use the component name (e.g. button, hyperlink)
-- Use pattern name (e.g. banner, additional-information)
-- Use package name (e.g. fast-ts-lint, fast-jss-manager, fast-components-react-msft)
-
-**`<description>`** is required and speaks to what the user gets from this PR.
-- Use single line
+**`<description>`** is required and speaks to what the user gets from this PR:
+- Be concise
 - Use lowercase
-- Use imperative, present tense (e.g. `fix` not `fixes`)
-- Use single sentence without sentence casing and no period at the end
-- Avoid redundant words in the title
+- Use imperative, present tense (e.g. `add` not `adds`)
+- Do not end with a period. Period.
+- Avoid redundant words
 
 Accepted title format
 ```
-<type>(<scope>): <description>
+<type>: <description>
 ```
 
 Example titles
 ```
-feat(button): add a border radius to button
-chore(fast-components-react-msft): add unit-tests for all components
-fix(button): update to 3px border radius
+feat: add a border radius to MSFT button
+chore: add unit-tests for all components
+fix: update MSFT design system to use 3px border radius
 ```
 
 ### Formatting messages
@@ -53,11 +45,9 @@ Example message
 ```
 Sequence indicators markup is now located after the slider markup to at the top for improved accessibility because the screen reader can read all of the slide options individually before interacting with the slider.
 
-fix #915,#920
-close #213
-resolve #429
+closes #213
 
-BREAKING CHANGE: This fix will break the existing code in such a way...
+BREAKING CHANGE
 ```
 
 

@@ -1,8 +1,6 @@
-This checklist may be used to streamline the process for reaching quality.
-
 Prior to reviewing with key stakeholders, it's recommended to perform this series of tests to build the confidence that you've met your customers' expectations and are able to deliver improved experiences.
 
-## Testing checklist for the Web
+## Quality checklist
 1. Test each page for design and content issues
     1. Test screen sizes from viewport 1 to 6
     2. Test screen orientations
@@ -12,17 +10,17 @@ Prior to reviewing with key stakeholders, it's recommended to perform this serie
         1. Test smallest amount of text
         2. Test largest amount of text
         3. Case sensitivity
-4. Test for localization (RTL, LTR)
+2. Test for localization (RTL, LTR)
     1. English
     2. Arabic
     3. Russian
     4. French
     5. Japanese
     6. Korean
-2. Test for progressive enhancement
+3. Test for progressive enhancement
     1. Test complete browser matrix
     2. Test for zooming browser from 200% and 25% 
-3. Test each component and pages for accessibility issues
+4. Test each component and pages for accessibility issues
     1. Test for keyboard accessibility
     2. Test for Mouse only interaction 
     3. Test for Touch interaction
@@ -31,10 +29,37 @@ Prior to reviewing with key stakeholders, it's recommended to perform this serie
     6. Test for text only
     6. Test with a screen reader
     7. Test with VoiceOver
-4. Add component to a realistic page
+5. Add component to a realistic page
     1. Import and initialize component as an outside user would
     2. Pass typical data to the component, including handled and unhandled props
     3. Ensure component works in typical real-world cases
+
+## Manual testing
+There is a [FAST-DNA documentation site for MSFT Components](https://msft-docs.fast-dna.net) that includes built in developer and testing tools to manually test.
+
+Additionally, there are services included in FAST-DNA under `./build/testing` that can be used for comprehensive testing. 
+
+### Visual Cross browser testing with Sauce Labs
+[Sauce Labs](https://saucelabs.com/beta/dashboard/builds) allows collaborators and contributors to execute automated tests against Selenium WebDriver on pre-configured browser matrix's. 
+
+The cross browser testing strategy focuses on the differences between browser rendering engines. There are three different [configuration files](https://github.com/Microsoft/fast-dna/tree/master/build/testing) based on feature maturity of ongoing work. 
+
+[Alpha](https://github.com/Microsoft/fast-dna/blob/master/build/testing/config-browsers.alpha.js) Immature feature development
+```Javascript
+$ node build/testing/sauce-labs/test-browsers.js alpha
+```
+
+[Beta](https://github.com/Microsoft/fast-dna/blob/master/build/testing/config-browsers.beta.js) Stable feature development
+```Javascript
+$ node build/testing/sauce-labs/test-browsers.js beta
+```
+
+[Release](https://github.com/Microsoft/fast-dna/blob/master/build/testing/config-browsers.release.js) Mature feature development
+```Javascript
+$ node build/testing/sauce-labs/test-browsers.js release
+```
+
+### Visual regression testing with Applitools
 
 ## Setup reviews
 After development is complete it's a good idea to meet with key stakeholders for buy-in and acceptance. The following reviews can ensure everyone has time to evaluate and provide feedback prior to delivery.

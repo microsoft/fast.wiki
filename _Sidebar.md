@@ -4,7 +4,7 @@ Getting started
 * [NPM packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 
 Contributor guidance
-* [New contributors](https://github.com/Microsoft/fast-dna/wiki/contributors)
+* [New contributors](https://github.com/Microsoft/fast-dna/wiki/my-first-code-contribution)
 * [Development](https://github.com/Microsoft/fast-dna/wiki/continuous-development)
 * [Pull requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
 * [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)

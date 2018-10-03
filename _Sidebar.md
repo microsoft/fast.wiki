@@ -4,6 +4,7 @@ Getting started
 * [NPM packages](https://github.com/Microsoft/fast-dna/wiki/packages)
 
 Contributor guidance
+* [Contributing](https://egghead.io/courses/how-to-contribute-to-an-open-source-project-on-GitHub)
 * [Development](https://github.com/Microsoft/fast-dna/wiki/continuous-development)
 * [Pull Requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
 * [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)

@@ -76,6 +76,32 @@ Prior to beginning to make UI changes on a new branch it's recommended to run in
 $ node build/testing/applitools/test-javascript.js
 ```
 
+### Visual UI/UX testing with Cypress
+Contributors can perform function user interface and experience testing as well as visual using the [Cypress](https://www.cypress.io/).  This could be considered for any experiences with a UI. This does not do visual regression testing at this time.  Cypress is not based on Selenium WebDriver and is known for it's performance. It's runs as Electron and a great developer experience with real-time debugging or as a CLI.
+
+First navigate to the Cypress working directory.
+```node
+$ cd ./build/testing/
+```
+
+To validate Cypress is configured correctly.
+```node
+$ npm run ui-tests:verify
+```
+
+Execute using Electron GUI.
+```node
+$ npm run ui-tests:open
+```
+
+Execute using the CLI
+```node
+$ npm run ui-tests:run
+```
+
+_When running as CLI, the results can be viewed as printed out to the command screen or in the cloud dashboard._
+
+
 ## Setup reviews
 After development is complete it's a good idea to meet with key stakeholders for buy-in and acceptance. The following reviews can ensure everyone has time to evaluate and provide feedback prior to delivery.
 

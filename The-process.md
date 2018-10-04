@@ -89,12 +89,12 @@ To validate Cypress is configured correctly.
 $ npm run ui-tests:verify
 ```
 
-Execute using Electron GUI.
+Execute through Electron for real-time user interaction and debugging.
 ```node
 $ npm run ui-tests:open
 ```
 
-Execute using the CLI
+Execute using the CLI.
 ```node
 $ npm run ui-tests:run
 ```

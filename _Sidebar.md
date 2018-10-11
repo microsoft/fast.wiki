@@ -7,7 +7,6 @@ Contributor guidance
 * [Getting started](https://github.com/Microsoft/fast-dna/wiki/getting-started)
 * [Development](https://github.com/Microsoft/fast-dna/wiki/continuous-development)
 * [Pull requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
-* [Repositories](https://github.com/Microsoft/fast-dna/wiki/repositories)
 * [Working with issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
 
 Git guidance

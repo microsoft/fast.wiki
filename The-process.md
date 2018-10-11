@@ -77,7 +77,7 @@ $ node build/testing/applitools/test-javascript.js
 ```
 
 ### Visual UI/UX testing with Cypress
-Contributors can perform function user interface and experience testing as well as visual using the [Cypress](https://www.cypress.io/).  This could be considered for any experiences with a UI. This does not do visual regression testing at this time.  Cypress is not based on Selenium WebDriver and is known for it's performance. It's runs as Electron and a great developer experience with real-time debugging or as a CLI.
+Contributors can perform functional user interface and experience testing using [Cypress](https://www.cypress.io/). This does currently include visual regression testing, though, a feature that has been requested. Cypress is not based on Selenium WebDriver and instead is built completely on JavaScript enabling significant performance advantages.
 
 First navigate to the Cypress working directory.
 ```node

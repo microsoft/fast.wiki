@@ -76,13 +76,9 @@ Prior to beginning to make UI changes on a new branch it's recommended to run in
 $ node build/testing/applitools/test-javascript.js
 ```
 
-### Visual UI/UX testing with Cypress
-Contributors can perform functional user interface and experience testing using [Cypress](https://www.cypress.io/). This does currently include visual regression testing, though, a feature that has been requested. Cypress is not based on Selenium WebDriver and instead is built completely on JavaScript enabling significant performance advantages.
+#### Visual Regression testing with Cypress SDK
 
-First navigate to the Cypress working directory.
-```node
-$ cd ./build/testing/
-```
+Contributors can perform functional user interface and experience testing using [Cypress](https://www.cypress.io/). This does currently include visual regression testing, though, a feature that has been requested. Cypress is not based on Selenium WebDriver and instead is built completely on JavaScript enabling significant performance advantages.
 
 To validate Cypress is configured correctly.
 ```node

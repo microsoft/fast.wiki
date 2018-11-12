@@ -3,7 +3,6 @@ For issues that are not clear, start from a clean slate by running the following
 
 ```bash
 $ lerna clean
-$ node build/clean-package-locks.js
 $ lerna bootstrap
 ```
 

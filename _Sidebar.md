@@ -1,1 +1,1 @@
-[Specifications](https://github.com/microsoft/fast-dna/wiki/specifications)
+[Specifications](https://github.com/microsoft/fast-dna/wiki)

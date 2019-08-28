@@ -1,14 +1,3 @@
-Getting started
-* [Prerequisite](https://github.com/Microsoft/fast-dna/wiki/prerequisites)
-* [Installation](https://github.com/Microsoft/fast-dna/wiki/installation)
-* [NPM packages](https://github.com/Microsoft/fast-dna/wiki/packages)
-
-Contributor guidance
-* [Getting started](https://github.com/Microsoft/fast-dna/wiki/getting-started)
-* [Development](https://github.com/Microsoft/fast-dna/wiki/continuous-development)
-* [Pull requests](https://github.com/Microsoft/fast-dna/wiki/pull-request-guidance)
-* [Working with issues](https://github.com/Microsoft/fast-dna/wiki/issue-guidance)
-
 Git guidance
 * [Update from origin](https://github.com/Microsoft/fast-dna/wiki/update-from-origin)
 * [Create a new branch](https://github.com/Microsoft/fast-dna/wiki/create-a-new-branch)

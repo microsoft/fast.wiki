@@ -8,7 +8,7 @@ This specification defines the model for organizations on the [Creator](https://
 
 ## Background
 
-Similar to a [team](https://github.com/microsoft/fast-dna/wiki/Creator:-Team), an organization is considered another way to group user accounts together to facilitate [collaboration](https://github.com/microsoft/fast-dna/wiki/Creator:-Collaboration).
+Similar to a [team](https://github.com/microsoft/fast-dna/wiki/Creator:-Teams), an organization is considered another way to group user accounts together to facilitate [collaboration](https://github.com/microsoft/fast-dna/wiki/Creator:-Collaboration).
 
 ## Definition
 

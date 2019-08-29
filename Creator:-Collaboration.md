@@ -12,12 +12,6 @@ If a user is logged in to an [account](https://github.com/microsoft/fast-dna/wik
 
 ## Definition
 
-Data that can be stored on a server falls into the following structures:
-- [User Accounts](https://github.com/microsoft/fast-dna/wiki/Creator:-User-Accounts)
-- [Projects](https://github.com/microsoft/fast-dna/wiki/Creator:-Projects)
-- [Teams](https://github.com/microsoft/fast-dna/wiki/Creator:-Teams)
-- [Organizations](https://github.com/microsoft/fast-dna/wiki/Creator:-Organizations)
-
 ### Sharing a project
 
 A project can be shared via an email address which can be to an existing or non-existing profile. It can also be shared via a public link.

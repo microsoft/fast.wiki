@@ -3,8 +3,10 @@
 This specification defines the requirements for user accounts in the [Creator]() application.
 
 ## Status of this document
+- [x] **DRAFT**
+- [x] **In Progress**
 
-This document is currently a *DRAFT* and is not considered a final guideline.
+This document is currently a draft and in progress, it is not considered a final guideline.
 
 ## Background
 

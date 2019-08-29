@@ -13,10 +13,10 @@ If a user is logged in to an [account](https://github.com/microsoft/fast-dna/wik
 ## Definition
 
 Data that can be stored on a server falls into the following structures:
-- [Account](https://github.com/microsoft/fast-dna/wiki/Creator:-User-Accounts)
-- [Project](https://github.com/microsoft/fast-dna/wiki/Creator:-Project)
-- [Team](https://github.com/microsoft/fast-dna/wiki/Creator:-Team)
-- [Organization](https://github.com/microsoft/fast-dna/wiki/Creator:-Organization)
+- [User Accounts](https://github.com/microsoft/fast-dna/wiki/Creator:-User-Accounts)
+- [Projects](https://github.com/microsoft/fast-dna/wiki/Creator:-Projects)
+- [Teams](https://github.com/microsoft/fast-dna/wiki/Creator:-Teams)
+- [Organizations](https://github.com/microsoft/fast-dna/wiki/Creator:-Organizations)
 
 ### Sharing a project
 

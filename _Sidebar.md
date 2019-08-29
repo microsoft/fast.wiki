@@ -1,4 +1,3 @@
-- [Specifications](https://github.com/microsoft/fast-dna/wiki/Specifications)
 - [Creator](https://github.com/microsoft/fast-dna/wiki/Creator)
   - [User Accounts](https://github.com/microsoft/fast-dna/wiki/Creator:-User-Accounts)
   - [Teams](https://github.com/microsoft/fast-dna/wiki/Creator:-Teams)

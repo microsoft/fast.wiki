@@ -4,7 +4,7 @@ This specification defines the requirements for the Creator application
 
 ## Status of this document
 
-- [x] **DRAFT**
+- [x] **Draft**
 - [x] **In Progress**
 
 ## Background

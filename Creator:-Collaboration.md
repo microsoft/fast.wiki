@@ -19,9 +19,3 @@ A project can be shared via an email address which can be to an existing or non-
 ### Storing the version history
 
 When changes are occurring, there should be a cadence of 5-15 minutes where the current state of the project is saved to the server.
-
-### Moving projects
-
-Projects can exist either tied to a user account or a team account. If a project is on a user account it should be able to move that project to a team account. This should still preserve any original history associated with that project.
-
-

@@ -3,7 +3,7 @@
 This specification defines the model for organizations on the [Creator](https://github.com/microsoft/fast-dna/wiki/Creator) application.
 
 ## Status of this document
-- [x] **DRAFT**
+- [x] **Draft**
 - [x] **In Progress**
 
 ## Background

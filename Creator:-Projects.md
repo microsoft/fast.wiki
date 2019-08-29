@@ -12,4 +12,10 @@ Projects are defined as application level prototypes. They may contain multiple 
 
 ## Definition
 
+### Project interface
+
 TBD
+
+### Moving projects
+
+Projects can exist either tied to a user account or a team account. If a project is on a user account it should be able to move that project to a team account. This should still preserve any original history associated with that project.

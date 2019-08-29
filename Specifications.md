@@ -1,5 +1,3 @@
-# Specifications
-
 Welcome to the FAST DNA specifications!
 
 This wiki makes available a process to turn proposals into standards. Standards can then be used as a reference point for code to be committed, it can also serve as reference for implementations of FAST DNA concepts. These may or may not directly tie into code, but should provide guidance on expectations for how to approach development into the various projects in the repository.

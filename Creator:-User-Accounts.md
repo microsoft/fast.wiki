@@ -6,8 +6,6 @@ This specification defines the requirements for user accounts in the [Creator]()
 - [x] **DRAFT**
 - [x] **In Progress**
 
-This document is currently a draft and in progress, it is not considered a final guideline.
-
 ## Background
 
 Anonymous users can create projects in the Creator application. In order to facilitate the ability to save data and application configurations to allow for personalization of such items as shortcuts, application theme, and so on, there is a need for users to be able to create accounts. This would also facilitate the ability to add teams or other collaborative groupings and share stored assets.

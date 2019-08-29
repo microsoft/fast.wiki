@@ -5,13 +5,21 @@ This wiki makes available a process to turn proposals into standards. Standards 
 ## Contributing a new specification
 
 ### 1. Submit an issue
+
 [Submit an issue](https://github.com/microsoft/fast-dna/issues/new/choose) and tag the issue with the label "proposal". This will open up the discussion to the community as to whether the contributors idea belongs in FAST DNA.
 
 ### 2. Create a page
-Once the issue has been confirmed as an acceptable addition to FAST DNA, create a new page in the wiki where the specification can live. This should start off as a draft, which can be denoted in the title by prepended with the text "[DRAFT]".
+
+Once the issue has been confirmed as an acceptable addition to FAST DNA, create a new page in the wiki where the specification can live. This should start off as a draft.
+
+A page should contain:
+Abstract - What is this specification about
+Status of this document - Check boxes with a possible combination of "Draft", "In progress" and "Accepted"
+Background - What problem is this specification attempting to solve
+Definition - The specification of the problem space, this is a free form space where the writer can research best practices for making the specification as clear as possible.
 
 ### 3. Iterate on the specification
 Using the initial issue, continue the discussion in the thread and update the specification with any accepted feedback. Continue this until a consensus has been reached.
 
 ### 4. Finalizing the specification
-Remove the "[DRAFT]" text from the title and add the text "1.0" to the end of the title.
+Remove the draft checkbox from the page and replace it with "Accepted"

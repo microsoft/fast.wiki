@@ -13,10 +13,10 @@ This wiki makes available a process to turn proposals into standards. Standards 
 Once the issue has been confirmed as an acceptable addition to FAST DNA, create a new page in the wiki where the specification can live. This should start off as a draft.
 
 A page should contain:
-Abstract - What is this specification about
-Status of this document - Check boxes with a possible combination of "Draft", "In progress" and "Accepted"
-Background - What problem is this specification attempting to solve
-Definition - The specification of the problem space, this is a free form space where the writer can research best practices for making the specification as clear as possible.
+- **Abstract** - What is this specification about
+- **Status of this document** - Check boxes with a possible combination of "Draft", "In progress" and "Accepted"
+- **Background** - What problem is this specification attempting to solve
+- **Definition** - The specification of the problem space, this is a free form space where the writer can research best practices for making the specification as clear as possible.
 
 ### 3. Iterate on the specification
 Using the initial issue, continue the discussion in the thread and update the specification with any accepted feedback. Continue this until a consensus has been reached.

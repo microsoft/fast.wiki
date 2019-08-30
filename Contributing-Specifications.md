@@ -14,6 +14,7 @@ Once the issue has been confirmed as an acceptable addition to FAST DNA, create 
 
 A page should contain:
 - **Abstract** - What is this specification about
+- **Owners** - Who are the owners of this document, use the github username preceeded by the "@" symbol.
 - **Status of this document** - Check boxes with a possible combination of "Draft", "In progress" and "Accepted"
 - **Background** - What problem is this specification attempting to solve
 - **Definition** - The specification of the problem space, this is a free form space where the writer can research best practices for making the specification as clear as possible.

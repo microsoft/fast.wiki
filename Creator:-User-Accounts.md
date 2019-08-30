@@ -2,6 +2,9 @@
 
 This specification defines the requirements for user accounts in the [Creator](https://github.com/microsoft/fast-dna/wiki/Creator) application.
 
+## Owners
+@janechu
+
 ## Status of this document
 - [x] **Draft**
 - [x] **In Progress**

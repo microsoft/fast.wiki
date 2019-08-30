@@ -2,6 +2,9 @@
 
 This specification defines the requirements for the Creator application.
 
+## Owners
+@janechu
+
 ## Status of this document
 
 - [x] **Draft**

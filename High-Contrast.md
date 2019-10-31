@@ -13,26 +13,43 @@ Edge supports Windows high contrast theming. In order for the components to be a
 ## Definition
 
 ### Media feature
-Media feature is used to detect high contrast mode. The media feature we are using is `-ms-high-contrast: active`. This is set on the selector.
+The media feature is used to detect high contrast mode. The media feature we are using is `-ms-high-contrast: active`. We've created a `const` for the media feature.
+```ts
+export const highContrastSelector: string = "@media (-ms-high-contrast: active)";
+```
+Example:
 ```ts
 callToAction__primary: {
-    "@media (-ms-high-contrast: active)": {
-        background: "Highlight",
-        color: "HighlightText",
+    [highContrastSelector]: {
+        background: "ButtonFace",
+        color: "ButtonText",
     }
 }
 ```
 
 ### High contrast system color
-Colors used to set an attribute's color value.
-* `WindowText` - sets the property to the `Text` color
-* `LinkText` - sets the property to the `Hyperlinks` color
-* `GrayText` - sets the property to `Disabled Text` color
-* `HighlightText` - sets the property to `Selected Text` color
-* `Highlight` - sets the property to `Selected background` color
-* `ButtonText` - sets the property to `Button Text` color
-* `ButtonFace` - sets the property to `Button background` color
-* `Window` - sets the property to `Background` color
+When the media feature is active, authors should use the system-color keywords as color values in properties.
+* `WindowText` - Text in application content or documents.
+* `LinkText`/`-ms-hotlight` - Text in non-active, non-visited, active, visited links.
+* `GrayText` - Disabled text.
+* `HighlightText` - Text of item(s) selected in a control.
+* `Highlight` - Background of item(s) selected in a control.
+* `ButtonText` - Text on push buttons.
+* `ButtonFace` - The face background color for push buttons.
+* `Window` - Background of application content or documents.
+
+Example:
+
+[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537810/highContrast_examples/highContrastAccent_uaefal.jpg]]
+```ts
+button__primary: {
+    [highContrastSelector]: {
+        background: "Highlight",
+        border-color: "Highlight",
+        color: "HighlightText",
+    },
+}
+```
 
 ### Windows high contrast system color
 Default theme in high contrast black and white
@@ -40,13 +57,14 @@ Default theme in high contrast black and white
 [[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572535994/highContrast_examples/HCTheme_black_sqfwrp.jpg]][[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572535994/highContrast_examples/HCTheme_white_vwonzg.jpg]]
 
 ### Common patterns
+There are common color scenarios between components, to help with having to re-write multiple times, you can use the common pattern presets.
 
 | __Name__ |  | __Example - black theme__ |
 |---|---|:---:|
 |`highContrastStealth`|Removes backplate and borders, sets foreground to `ButtonText`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537810/highContrast_examples/highContrastStealth_akc3vh.jpg]]|
 |`highContrastOutline`|Removes backplate, sets foreground to `ButtonText` and background to `ButtonFace`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537807/highContrast_examples/highContrastOutline_i0ecfs.jpg]]|
 |`highContrastAccent`|Removes backplate, sets foreground to `HighlightText` and background to `Highlight`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537810/highContrast_examples/highContrastAccent_uaefal.jpg]]|
-|`highContrastSelected`|Sets background to 'Highlight' and foreground to `HighlightText`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537808/highContrast_examples/highContrastSelected_ewtpiy.jpg]]|
+|`highContrastSelected`|Sets background to `Highlight` and foreground to `HighlightText`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537808/highContrast_examples/highContrastSelected_ewtpiy.jpg]]|
 |`highContrastSelectedOutline`|Sets foreground and border to `Highlight`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537809/highContrast_examples/highContrastSelectedOutline_lyp2xn.jpg]]|
 |`highContrastDoubleFocus`|Sets double borders for keyboard focus. Outer border is `ButtonText` and inner border is `ButtonFace`|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537810/highContrast_examples/highContrastDoubleFocus_hf0sgt.jpg]]|
 |`highContrastOutlineFocus`|Sets focus border to 4px for keyboard focus. Borders are set to `ButtonText` color|[[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537808/highContrast_examples/highContrastOutlineFocus_whsidi.jpg]]|

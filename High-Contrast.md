@@ -1,4 +1,4 @@
-# Abstract
+## Abstract
 
 This specification defines the requirement for contributing to adding high contrast to FAST components.
 

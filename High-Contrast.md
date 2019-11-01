@@ -59,7 +59,7 @@ Default theme in high contrast black and white
 ### Common patterns
 There are common color scenarios between components, you can use the common pattern presets that have combinations of foreground, background, and border set to a system color.
 
-One thing to note, the foreground, background, and border, among the presets have similar colors, just note that the difference are system color keywords, like `Text` and `ButtonText`, or `Window` and `ButtonFace`.
+One thing to note, the foreground, background, and border, among the presets have similar colors, the difference is the system-color keywords, like `Text` and `Button Text`, or `Window` and `ButtonFace`.
 
 | __Name__ |Foreground|Background|Border| __Example - black theme__ |
 |---|:---:|:---:|:---:|:---:|

@@ -5,6 +5,7 @@ This specification defines the requirement for contributing to adding high contr
 ## Status of this document
 
 - [x] **Draft**
+- [x] **In Progress**
 
 ## Background
 

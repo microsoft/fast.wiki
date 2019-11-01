@@ -57,7 +57,9 @@ Default theme in high contrast black and white
 [[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572535994/highContrast_examples/HCTheme_black_sqfwrp.jpg]][[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572535994/highContrast_examples/HCTheme_white_vwonzg.jpg]]
 
 ### Common patterns
-There are common color scenarios between components, to help with having to re-write multiple times, you can use the common pattern presets.
+There are common color scenarios between components, you can use the common pattern presets that have combinations of foreground, background, and border set to a system color.
+
+One thing to note, the foreground, background, and border, among the presets have similar colors, just note that the difference are system color keywords, like `Text` and `ButtonText`, or `Window` and `ButtonFace`.
 
 | __Name__ |Foreground|Background|Border| __Example - black theme__ |
 |---|:---:|:---:|:---:|:---:|

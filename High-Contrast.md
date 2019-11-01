@@ -12,12 +12,12 @@ Edge supports Windows high contrast theming. In order for the components to be a
 
 ## Definition
 
-### Media feature
+### Media feature  
 The media feature is used to detect high contrast mode. The media feature we are using is `-ms-high-contrast: active`. We've created a `const` for the media feature.
 ```ts
 export const highContrastSelector: string = "@media (-ms-high-contrast: active)";
 ```
-Example:
+Example:  
 ```ts
 callToAction__primary: {
     [highContrastSelector]: {
@@ -27,7 +27,7 @@ callToAction__primary: {
 }
 ```
 
-### High contrast system color
+### High contrast system color  
 When the media feature is active, authors should use the system-color keywords as color values in properties.
 * `WindowText` - Text in application content or documents.
 * `LinkText`/`-ms-hotlight` - Text in non-active, non-visited, active, visited links.
@@ -38,8 +38,7 @@ When the media feature is active, authors should use the system-color keywords a
 * `ButtonFace` - The face background color for push buttons.
 * `Window` - Background of application content or documents.
 
-Example:
-
+Example:  
 [[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572537810/highContrast_examples/highContrastAccent_uaefal.jpg]]
 ```ts
 button__primary: {
@@ -50,15 +49,34 @@ button__primary: {
     },
 }
 ```
+**Adding link color to anchors**  
+To make sure the anchors are set to the link color, we need to check for multiple media features. In addition to `-ms-high-contrast`, there is also `forced-colors`.
 
-### Windows high contrast system color
+Use `highContrastLinkValue`, this will check for the media feature and use the correct system color.  
+```ts
+// Function used to to set link color base on 'forced-color'
+export function applyHighContrastLinkValue(): string {
+    return canUsedForcedColors() ? "LinkText !important" : "-ms-hotlight !important";
+}
+export const highContrastLinkValue: string = applyHighContrastLinkValue();
+```  
+Example:  
+```ts
+"a&": {
+    [highContrastSelector]: {
+        color: highContrastLinkValue,
+        fill: highContrastLinkValue,
+    },
+},
+```
+
+### Windows high contrast system color  
 Default theme in high contrast black and white
 
 [[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572535994/highContrast_examples/HCTheme_black_sqfwrp.jpg]][[https://res.cloudinary.com/dm4izfqmy/image/upload/v1572535994/highContrast_examples/HCTheme_white_vwonzg.jpg]]
 
-### Common patterns
-There are common color scenarios between components, you can use the common pattern presets that have combinations of foreground, background, and border set to a system color.
-
+### Common patterns  
+There are common color scenarios between components, you can use the common pattern presets that have combinations of foreground, background, and border set to a system color.  
 One thing to note, the foreground, background, and border, among the presets have similar colors, the difference is the system-color keywords, like `Text` and `Button Text`, or `Window` and `ButtonFace`.
 
 | __Name__ |Foreground|Background|Border| __Example - black theme__ |

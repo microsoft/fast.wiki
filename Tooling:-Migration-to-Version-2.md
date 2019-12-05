@@ -1,4 +1,4 @@
-# Migration to Tooling Version 2
+# Abstract
 
 There are a few breaking changes between version 1 and version 2, detailed in this migration document which will show the changes that will be necessary for any upgrades.
 

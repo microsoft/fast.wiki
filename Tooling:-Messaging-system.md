@@ -42,23 +42,23 @@ Once initialized, this instance will listen for components to register to it.
 Initializing:
 ```tsx
 // main.tsx
-let fastMessagingWorker: Worker | void = undefined;
+let fastMessageSystemWebWorker: Worker | void = undefined;
 
 if (window.Worker) {
-    fastMessagingWorker = new Worker("messaging-service-web-worker.js");
+    fastMessageSystemWebWorker = new Worker("message-system-web-worker.js");
 }
 
 // insert the messaging system to components
 
 <Form
-    messagingSystem={fastMessagingWorker}
+    messagingSystem={fastMessageSystemWebWorker}
     // ...other properties
 />
 ```
 
 Implementation (DRAFT):
 ```js
-// messaging-service-web-worker.js
+// message-system-web-worker.js
 const registeredComponents = {};
 
 onmessage = function(e) {
@@ -79,7 +79,7 @@ onmessage = function(e) {
                     });
                 break;
                 case "deregister":
-                    delete regusteredComponents[e.data.id];
+                    delete registeredComponents[e.data.id];
 
                     postMessage({
                         type: "component",
@@ -101,9 +101,9 @@ A component adding itself to the ecosystem will need to register to the messagin
 1. A component is mounted, it sends a registration message to the messaging system
 2. The messaging system registers the component and sends back an acknowledgement to the component that it has been registered, and gives it a unique identifier
 
-## Component deregistration lifecycle
+## Component de-registration lifecycle
 
-1. The component is unmounted, it sends a deregistration message to the messaging system
+1. The component is unmounted, it sends a de-registration message to the messaging system
 2. The messaging system deregisters the component and sends back an acknowledgement to the component that it has been deregistered, with the unique identifier that it had been registered with
 
 ## Types of message
@@ -117,7 +117,7 @@ Components can subscribe to changes in data with an included subset of actions o
 
 #### Register a component
 
-Registering a component allows the component to recieve messages from the messaging utility.
+Registering a component allows the component to receive messages from the messaging utility.
 
 Example:
 ```typescript
@@ -136,13 +136,13 @@ Example:
 
 #### De-register a component
 
-Deregistering a component removes the component from recieving messages from the messaging utility.
+Deregistering a component removes the component from receiving messages from the messaging utility.
 
 Example:
 ```typescript
 {
     type: "component",
-    action: "deregister",
+    action: "de-register",
     id: myId
 }
 ```
@@ -207,7 +207,7 @@ Example:
 
 ## Messaging system data storage
 
-The messaging system will store data and perform actions on it. If a component has subscribed to actions/types it will recieve a postMessage when the action is completed.
+The messaging system will store data and perform actions on it. If a component has subscribed to actions/types it will receive a postMessage when the action is completed.
 
 Data comes in two formats, the "[data](#data)" which is in the form which can be interpreted by a JSON schema, and the "[dictionary](#dictionary)" which is a flat object with keys, intended to be used as a faster and more accurate method of data manipulation.
 
@@ -307,7 +307,7 @@ Example from a button component:
     id4: {
         self: "id4",
         parent: "id1",
-        relativeDataLocatino: "icons",
+        relativeDataLocation: "icons",
         schemaLocation: "properties.icons",
         label: "Icons",
         data: [
@@ -321,7 +321,7 @@ Example from a button component:
         self: "id5",
         parent: "id4",
         relativeDataLocation: "icons[0]",
-        schemaLocatino: "properties.icons.items",
+        schemaLocation: "properties.icons.items",
         label: "Icon",
         text: "chevron",
         items: []

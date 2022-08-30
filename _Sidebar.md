@@ -4,7 +4,7 @@
 ### Team Standups
 
 - 2022
-  - [August](https://github.com/microsoft/fast-dna/wiki/standup:-2022-august)
+  - [August](https://github.com/microsoft/fast-dna/wiki/Standups:-August-2022)
 
 <!---
 

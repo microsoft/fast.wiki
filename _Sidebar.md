@@ -1,6 +1,12 @@
 ### Introduction
 - [Home](https://github.com/microsoft/fast-dna/wiki)
-- [Contributing specifications](https://github.com/microsoft/fast-dna/wiki/Contributing-Specifications)
+
+### Team Standups
+
+- 2022
+  - [August](https://github.com/microsoft/fast-dna/wiki/standup:-2022-august)
+
+<!---
 
 ### Specifications
 
@@ -13,3 +19,5 @@
     - [Organizations](https://github.com/microsoft/fast-dna/wiki/Creator:-Organizations)
     - [Projects](https://github.com/microsoft/fast-dna/wiki/Creator:-Projects)
     - [Collaboration](https://github.com/microsoft/fast-dna/wiki/Creator:-Collaboration)
+
+-->

@@ -30,6 +30,7 @@
 
 - Back porting attribute inheritance bug fix in FASTElement attributes.
 - Enabling better support for Scoped Custom Element Registries
+- Adding more documentation on non-decorator usage.
 
 ### @vnbaaij
 

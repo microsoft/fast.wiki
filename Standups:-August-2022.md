@@ -34,7 +34,7 @@
 
 - Picking back up the `FASTDatePicker` work and updating to vNext
 
-### @EisenbergEffect
+### @eisenbergeffect
 
 - Exposing access to async local storage for SSR
 - Re-working new state/computed reactivity helpers

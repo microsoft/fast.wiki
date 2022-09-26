@@ -30,7 +30,7 @@ Coming soon...
 
 - Picking back up work on date picker
 
-### @EisenbergEffect
+### @eisenbergeffect
 
 - Back porting attribute inheritance bug fix in FASTElement attributes.
 - Enabling better support for Scoped Custom Element Registries
@@ -74,7 +74,7 @@ Coming soon...
 
 - Determining what to do with the attribute reflection experiment (closed)
 
-### @EisenbergEffect
+### @eisenbergeffect
 
 - Addressing an inheritance bug in FASTElement attributes.
     - Port back to FASTElement 1.x

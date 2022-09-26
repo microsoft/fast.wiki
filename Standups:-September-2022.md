@@ -23,7 +23,7 @@ Coming soon...
 
 ### @radium-v
 
-- [[Working on fast-foundation Playwright infrastructure and tests](https://github.com/microsoft/fast/pull/6189)](https://github.com/microsoft/fast/pull/6189)
+- [Working on fast-foundation Playwright infrastructure and tests](https://github.com/microsoft/fast/pull/6189)
 - Hackathon: Exploring official Storybook plugin for FAST
 
 ### @robarbms

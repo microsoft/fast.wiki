@@ -1,6 +1,43 @@
 ## October 10, 2022
 
-Coming soon...
+### @chrisdholt
+
+- Fixes for tree-view component
+- Radio group issue under investigation
+- Continuing to refine fast-foundation vNext
+
+### @janechu
+
+- Finishing up CLI migration
+- Preparing CLI for broader contribution
+- Working on updating for the latest Foundation
+
+### @falkicon
+
+- Looking into Discord events/stages as an opportunity for opening up the FAST Standup and Open Mics
+- Looking at how we can get a website refresh going, potentially using some recent newer designs. Primarily focused on homepage re-design.
+
+### @radium-v (John Kreitlow)
+
+- Exploring Floating UI vs. Anchored Region
+
+### @nicholasrice (Nick Rice)
+
+- Working on implementing defer-hydration support into fast-ssr and fast-element to enable author control over fast-element hydration timing.
+
+### @eisenbergeffect (Rob Eisenberg)
+
+- Bug fix for event
+- Begin security improvements for fast-element
+- Better documentation for non-decorator usage
+
+### @vnbaaij (Vincent Baaij)
+
+- Working on non-component functionality for Blazor, such as layout stack views, panels, etc.
+
+### @prudepixie (Wendy Hsu)
+
+- Exploring a repeat perf regression
 
 ## October 3, 2022
 

@@ -1,6 +1,51 @@
 ## October 17, 2022
 
-Coming soon...
+### @bheston
+
+- Finishing up open PRs on `fast-foundation` templates
+
+### @chrisdholt
+
+- Fixes for `TreeView` component
+- `RadioGroup` issue under investigation
+- Continuing to refine `fast-foundation` vNext
+- Resolving Floating UI proposal
+- Looking into an issue with the `FluentAccordionItem` and Blazor
+
+### @janechu
+
+- Preparing CLI for broader contribution
+- Working on updating to the latest `fast-foundation`
+    - Converting CLI project files to vNext
+
+### @falkicon
+
+- Onboarding some new collaborators.
+
+### @radium-v
+
+- Exploring Floating UI vs. Anchored Region
+
+### @kingoftac
+
+- Preparing official StackBlitz setups for `fast-element` v1 and v2
+
+### @nicholasrice
+
+- Working on implementing defer-hydration support into `fast-ssr` and `fast-element` to enable author control over `fast-element` hydration timing.
+
+### @eisenbergeffect
+
+- Finishing up the new security improvements PR for fast-element
+
+### @vnbaaij
+
+- Working on non-component functionality next, such as layout stack views, panels, etc.
+- Preparing the Fluent UI Blazor 2.0 release
+
+### @prudepixie
+
+- Exploring a repeat perf regression
 
 ## October 10, 2022
 

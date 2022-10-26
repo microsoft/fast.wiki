@@ -1,6 +1,47 @@
 ## October 24, 2022
 
-Coming soon...
+### @bheston
+
+- Working on fast-foundation template updates with @chrisdholt.
+- A few open PRs on plugin and adaptive ui are under review.
+
+### @chrisdholt
+
+- Continuing to refine fast-foundation vNext
+
+### @janechu
+
+- Preparing CLI for broader contribution
+- Working on updating for the latest Foundation
+    - Convert CLI project files to vNext
+
+### @radium-v
+
+- Tooltip Floating UI changes are ready. Commit pending menu item, pending select/combobox.
+- Tooltip aria-describedby issue addressed.
+
+### @KingOfTac (Community Contributor)
+
+- Preparing official StackBlitz setups for fast-element v1 and v2
+- Finishing a PR to remove the unsupported delegatesFocus from components.
+
+### @nicholasrice
+
+- Working on a number of different design token issues:
+    - First is a bug causing a stack overflow when a token is set within a subscriber.
+    - Additionally, need to verify the behavior, but there is a bug where design token isn’t resolving parent context; related to behaviors. This means child components are invoked and behaviors attached before ancestor behaviors.
+    - One more design token bug as well.
+
+### @eisenbergeffect
+
+- Finishing up security improvements for fast-element
+- Enabling the use of design tokens in HTML
+- Cleanup of fast-element code (some re-org of code, removing deprecated APIs, etc.)
+
+### @vnbaaij
+
+- Working on combobox, listbox, and select in Blazor.
+- Continuing work on getting the beta out on v2
 
 ## October 17, 2022
 
@@ -30,7 +71,7 @@ Coming soon...
 
 - Exploring Floating UI vs. Anchored Region
 
-### @kingoftac
+### @kingoftac (Community Contributor)
 
 - Preparing official StackBlitz setups for `fast-element` v1 and v2
 

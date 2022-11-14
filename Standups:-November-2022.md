@@ -1,6 +1,33 @@
 ## November 7, 2022
 
-Coming soon...
+### @falkicon
+
+- Onboarding new folks as contributors.
+
+### @radium-v
+
+- Updating picker
+- New playwright tests for form association
+
+### @eisenbergeffect
+
+- Cleanup of fast-element (some re-org of code, removing deprecated APIs, etc.)
+- Documentation RFC
+- Looking into adding className and classList support for SSR
+- Performance improvements for inlined templates
+
+### @vnbaaij
+
+- Continuing work on Blazor v2 beta
+- Fine-tuning Blazor documentation and examples
+
+### @scomea
+
+- Updates to data grid for row selection and scroll into view
+
+### @prudepixie
+
+- Two small PRs to unblock benchmark runs
 
 ## November 7, 2022
 

@@ -21,7 +21,7 @@
 - Continuing work on Blazor v2 beta
 - Fine-tuning Blazor documentation and examples
 
-### @scomea
+### @scomea (Community Contributor)
 
 - Updates to data grid for row selection and scroll into view
 

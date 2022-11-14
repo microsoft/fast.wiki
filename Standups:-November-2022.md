@@ -1,5 +1,9 @@
 ## November 7, 2022
 
+Coming soon...
+
+## November 7, 2022
+
 ### @chrisdholt
 
 - Continuing to refine fast-foundation vNext

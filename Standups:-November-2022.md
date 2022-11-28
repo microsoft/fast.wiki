@@ -1,3 +1,42 @@
+## November 28, 2022
+
+### @chrisdholt
+
+- Continuing to refine fast-foundation vNext
+- Looking into a variety of issues in components that have recently been reported
+- Exploring form association approaches
+
+### @janechu
+
+- Preparing CLI for broader contribution and integration of the UW Impact++ Team
+- Working on updating for the latest Foundation
+    - Convert CLI project files to vNext
+
+### @radium-v
+
+- Floating UI integration into tooltip.
+- New playwright tests for from association merging shortly.
+
+### @KingOfTac (Community Contributor)
+
+- Stackblitz templates and docs vNext contributions
+- Working with Jane on the CLI
+
+### @eisenbergeffect 
+
+- Cleanup of fast-element (some re-org of code, removing deprecated APIs, etc.)
+- Performance improvements for inlined templates
+- WebKit fixes
+- Documentation
+
+### @vnbaaij
+
+- Preparing RC1 of v2
+
+### @prudepixie
+
+- Troubleshooting site cert. issues.
+
 ## November 14, 2022
 
 ### @falkicon
